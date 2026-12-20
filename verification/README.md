@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `84f6162068386ddc3593143c8d8bc88786d720a2`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `1b417dd0ef0e14a11f8345ae5feb0f222c38e111`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为手动调度参数（workflow_dispatch inputs）校验器，检查必填参数存在性、默认值回退以及类型合规（string/boolean/choice）。
 - [独立判据及枚举](model.k) 生成 24 个观察值，期望为真的有 13 个，为假的有 11 个。
 - 输入边界为类型类别 × 必填标志 × 输入值与默认值组合共 32 组参数校验。
