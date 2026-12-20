@@ -11,5 +11,9 @@ fn main() {
 
     let bad = workflow_inputs::check_inputs(2, true, "yes", "");
     assert(!bad.ok && bad.rc == 3);
+    assert(workflow_inputs::inputs_diagnostic(3) == "input_value_type_mismatch");
+    assert(workflow_inputs::inputs_diagnostic(99) == "unknown_error");
+    let e1 = workflow_inputs::check_inputs(9, true, "x", "");
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }

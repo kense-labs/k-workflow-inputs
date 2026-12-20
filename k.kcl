@@ -1,6 +1,6 @@
 package {
     name = "workflow_inputs"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K0953 K 调度参数校验 (开发与运维 / 持续集成)"
