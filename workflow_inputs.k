@@ -1,7 +1,7 @@
 namespace workflow_inputs;
 
 import std;
-import .internal.core;
+import .internal.workflow_inputs_core;
 
 struct InputCheck {
     ok:           bool = false,
@@ -28,10 +28,10 @@ fn check_inputs(kind: i64, required: bool, provided: const u8[:], fallback: cons
         return InputCheck { ok: false, rc: 2, .. };
     }
     if val.len > 0 {
-        if kind == 2 && !core::is_bool_str(val) {
+        if kind == 2 && !workflow_inputs_core::is_bool_str(val) {
             return InputCheck { ok: false, rc: 3, .. };
         }
-        if kind == 3 && !core::is_env_choice(val) {
+        if kind == 3 && !workflow_inputs_core::is_env_choice(val) {
             return InputCheck { ok: false, rc: 3, .. };
         }
     }

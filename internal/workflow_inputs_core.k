@@ -1,4 +1,4 @@
-namespace core;
+namespace workflow_inputs_core;
 
 import std;
 
