@@ -1,0 +1,8 @@
+{
+  "scope": "手动调度参数（workflow_dispatch inputs）校验器，检查必填参数存在性、默认值回退以及类型合规（string/boolean/choice）。",
+  "domain": "类型类别 × 必填标志 × 输入值与默认值组合共 32 组参数校验。",
+  "mutant": [
+    "    if val.len == 0 && required {",
+    "    if false && val.len == 0 && required {"
+  ]
+}
