@@ -9,7 +9,7 @@ struct InputCheck {
     used_default: bool = false,
 }
 
-fn inputs_diagnostic(rc: i64) -> const u8[:] {
+inline fn inputs_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_input_type"; }
     if rc == 2 { return "missing_required_input"; }
@@ -18,7 +18,7 @@ fn inputs_diagnostic(rc: i64) -> const u8[:] {
 }
 
 // kind: 1=string, 2=boolean, 3=env_choice
-fn check_inputs(kind: i64, required: bool, provided: const u8[:], fallback: const u8[:]) -> InputCheck {
+inline fn check_inputs(kind: i64, required: bool, provided: const u8[:], fallback: const u8[:]) -> InputCheck {
     if kind < 1 || kind > 3 {
         return InputCheck { ok: false, rc: 1, .. };
     }

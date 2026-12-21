@@ -2,10 +2,10 @@ namespace workflow_inputs_core;
 
 import std;
 
-fn is_bool_str(s: const u8[:]) -> bool {
+inline fn is_bool_str(s: const u8[:]) -> bool {
     return s == "true" || s == "false";
 }
 
-fn is_env_choice(s: const u8[:]) -> bool {
+inline fn is_env_choice(s: const u8[:]) -> bool {
     return s == "dev" || s == "staging" || s == "prod";
 }
